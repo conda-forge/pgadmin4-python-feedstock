@@ -77,7 +77,7 @@ requirements:
     - Flask-Mail 0.*
     - Flask-Migrate 4.*
     - Flask-Paranoid 0.*
-    - Flask-Security-Too 5.8.4
+    - Flask-Security-Too ==5.8.4
     - Flask-SocketIO 5.7.*
     - Flask-SQLAlchemy 3.1.*
     - Flask-WTF 1.3.*
