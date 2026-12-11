@@ -13,7 +13,7 @@ source:
     patches:
       - patches/optimize-terser-memory.patch
       - patches/cryptography-cfb8-import-fallback.patch
-      - patches/relax-flask-security-too.patch
+      # - patches/relax-flask-security-too.patch
 
 build:
   number: 0
